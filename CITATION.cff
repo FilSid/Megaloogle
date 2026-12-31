@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use Megaloogle in your research."
+type: software
+title: Megaloogle
+authors:
+  - name: "Megaloogle contributors"
+version: "0.1.0"
+repository-code: "https://github.com/FilSid/Megaloogle"
+license: MIT
